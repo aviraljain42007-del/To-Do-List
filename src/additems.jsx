@@ -1,6 +1,11 @@
-import { useState } from "react"
+import { useContext, useState } from "react"
 import css from "./additems.module.css"
-function Additems({add}) {
+import { Todocontext } from "./storeitems";
+function Additems() {
+
+
+let{add} = useContext(Todocontext);
+
 
 
 let[todoname , settodoname] = useState();
